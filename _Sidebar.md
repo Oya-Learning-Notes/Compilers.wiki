@@ -3,3 +3,6 @@
 # Parser
 
 - [LR(0) Parser](./LR(0)-Parser)
+- [SLR(1)-Parser](./SLR(1)-Parser)
+- [LR(1) Parser](./LR(1)-Parser)
+- [LALR(1)-Parser](./LALR(1)-Parser)
