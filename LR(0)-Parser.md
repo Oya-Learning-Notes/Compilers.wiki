@@ -130,4 +130,4 @@ $$
 
 > Note: $R_j$ means reduce using Production $P_j$
 
-> Here note that because we are dealing with **LR(0) parser**, so **reduce action applys for ALL input characters (including ending symbol $\#$)**, we use $*$ to represent set $Action(S_i, x) = R_j$ for ALL terminal $x$ in this language.
+> Here note that because we are dealing with **LR(0) parser**, so **reduce action applys for ALL input characters (including ending symbol $`\#`$)**, we use $*$ to represent set $Action(S_i, x) = R_j$ for ALL terminal $x$ in this language.
