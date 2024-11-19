@@ -8,9 +8,11 @@ Sometimes, SLR(1) Parser is still not capable, then we can try out LR(1).
 This time, we don’t use $Follow$ set anymore, instead, we directly embed the lookahead into Items, something like below:
 
 $$
+\begin{aligned}
 S’ \to S, \$ \\
 S \to Ab, \$ \\
 A \to xyz, b \\
+\end{aligned}
 $$
 
 The lookahead part will propagate during discovery of DFA node.
