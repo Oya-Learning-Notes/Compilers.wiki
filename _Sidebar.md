@@ -2,6 +2,7 @@
 
 - [Elimination Of Left-Recursive](./Left-Recursive-Elimination-Algorithm)
 - [Calculate First Set](./Calculate-First-Set)
+- [Calculate Follow Set](./Calculate-Follow-Set)
 
 # Parser
 
