@@ -20,5 +20,5 @@ $$
 If $\varepsilon \in fisrt(\alpha)$:
 
 $$
-select(A \to \alpha) = (first(\alpha) - \varepsilon) \cup follow(\alpha) 
+select(A \to \alpha) = (first(\alpha) - \varepsilon) \cup follow(A) 
 $$
