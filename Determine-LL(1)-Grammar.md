@@ -22,3 +22,5 @@ If $\varepsilon \in fisrt(\alpha)$:
 $$
 select(A \to \alpha) = (first(\alpha) - \varepsilon) \cup follow(A) 
 $$
+
+> Note in this case, the $follow(LHS)$ is used, not using RHS sequence $\alpha$
