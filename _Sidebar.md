@@ -11,3 +11,7 @@
 - [SLR(1) Parser](./SLR(1)-Parser)
 - [LR(1) Parser](./LR(1)-Parser)
 - [LALR(1) Parser](./LALR(1)-Parser)
+
+# Refs
+
+- [短语，直接短语，句柄](https://www.cnblogs.com/raicho/p/11540515.html)
