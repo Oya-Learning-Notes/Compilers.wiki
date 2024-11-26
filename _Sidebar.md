@@ -14,4 +14,6 @@
 
 # Refs
 
-- [短语，直接短语，句柄](https://www.cnblogs.com/raicho/p/11540515.html)
+- 短语，直接短语，句柄
+  - [Blog](https://www.cnblogs.com/raicho/p/11540515.html)
+  - [CSDN](https://blog.csdn.net/weixin_51995229/article/details/128445374)
