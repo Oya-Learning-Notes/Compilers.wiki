@@ -6,7 +6,7 @@
 - [Determine LL(1) Grammar](./Determine-LL(1)-Grammar)
 - [LL(1) Parsing Workflow](./LL(1)-Parsing)
 
-# Parser
+# Bottom-Up Analyze
 
 - [LR(0) Parser](./LR(0)-Parser)
 - [SLR(1) Parser](./SLR(1)-Parser)
