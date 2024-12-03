@@ -13,6 +13,8 @@
 - [LR(1) Parser](./LR(1)-Parser)
 - [LALR(1) Parser](./LALR(1)-Parser)
 
+[Parsers General](./Parsers-General)
+
 # Refs
 
 - 短语，直接短语，句柄
