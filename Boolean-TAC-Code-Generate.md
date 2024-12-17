@@ -7,3 +7,10 @@ This method use the boolean result to control the flow of the procedure.
 > This is a **L Translation Paradigm**.
 
 Inside this attribute grammar, **both `.true` and `.false` attribute should be a gotoable label**.
+
+## About This Grammar
+
+Note that:
+
+- `.true` & `.false` always passing top down.
+- `.code` always passing bottom up.
