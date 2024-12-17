@@ -40,9 +40,10 @@ However, we still need it if we want to achieve short circuit effect, we **need 
 
 # Conclusion
 
-In this paradigm, we focus on passing up two categories of data:
+In this paradigm, we focus on passing up two categories of data: **`Control` and `BackpatchMark`**.
 
-- `Control`: Control data means all kind of “linklists”, they are **spawned in some leave nodes and keep passing up** until **reach some symbol that has the ability to backpatch them**.
-- `BackpatchMark`: These `M` symbols are **redundant to CFG, but useful to use as a mark of a place we may need to jump to**. Those symbols that has the ability to backpatch the linklist usually get their patch point info from these `M` symbols’ `.gotostm` attribute.
+**`Control`**: Control data means all kind of “linklists”, they are **spawned in some leaves nodes and keep passing up** until **reach some symbol that has the ability to backpatch them**.
+
+**`BackpatchMark`**: These `M` symbols are **redundant to CFG, but useful to use as a mark of a place we may need to jump to**. Those symbols that has the ability to backpatch the linklist usually get their patch point info from these `M` symbols’ `.gotostm` attribute.
 
 
