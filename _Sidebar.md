@@ -20,6 +20,7 @@
 - [Boolean To TAC](./Boolean-TAC-Code-Generate)
 - [Backpatching](./Linklist-Backpatching)
 - [Basic Block Opt](./Basic-Block)
+- [DAG Graph Optimization](./TAC-to-DAG-Optimization)
 
 # Refs
 
