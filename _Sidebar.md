@@ -19,7 +19,7 @@
 
 - [Boolean To TAC](./Boolean-TAC-Code-Generate)
 - [Backpatching](./Linklist-Backpatching)
-- [Basic Block Opt](./Basic-Block-Optimize)
+- [Basic Block Opt](./Basic-Block)
 
 # Refs
 
