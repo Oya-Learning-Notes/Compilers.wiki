@@ -15,7 +15,7 @@ This means, we need to first **find all entry lines in the TAC code**, then from
 A TAC line could be entry line of BB if it satisfies one of the following criteria:
 
 - Is **start** of the code.
-- Is line **after `goto`/conditional jump** line.
+- Is line **after conditional jump** line. (Not the one after `goto` or `halt`)
 - Is **target line** of other `goto` line.
 
 > Checkout TSU PDFP267 for more info.
