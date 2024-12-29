@@ -1,6 +1,12 @@
-# Lexical Analysis
+# Lexical & Grammar
+
+## Lexical
 
 - [Regex & Regular Grammar & Automata](./Regex-&-Regular-Grammar-&-Automata)
+
+## Grammar
+
+- [Grammar Construction](./Grammar-Construction)
 
 # Top-Down Analyze
 
