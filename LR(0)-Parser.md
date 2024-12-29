@@ -1,3 +1,4 @@
+
 # LR(0)
 
 When doing LR(0) analysis, one of the way to determine action table is directly calculating the Viable Prefix.
@@ -22,14 +23,16 @@ Then we can calculate the derivable prefix $LR(0)Context$ for any production $N 
 
 $LR(0)Context(N) := LC(N) \cdot \alpha$
 
-## Construct Action Table
+## Determine Actions
 
 Once we have the deductible prefix, we could use the following rule to determine the action:
 
 - If the current prefix is one of the deductible prefix, perform deduce operation.
 - Perform shift operation.
 
-# Item Cluster
+# Construct Parse Table
+
+## Items
 
 Just the most simple items, with no any *lookahead (since we are discussing about LR(0) which just essentially means we do not care about any lookahead)*
 
@@ -41,9 +44,12 @@ The processing could be concluded as:
 
 After the steps above, we could **get a NFA which’s states contain a set of Item**. If we want, we could **convert it to DFA then simplify it**.
 
+> Notice when simply the DFA, we should think about if a DFA node that points to nothing should be considered as equivalent. 
+> 
+> In $LR(0)$, it's fine to merge the states that both has no outgoing edges(that is, has no transition), but it’s not the case in some other LR algorithm, for example in $CLR$.
+
 > Note: Need further discussion about if we can simplify this NFA, if we could, how?
 
-> Notice when simply the DFA, we should think about, if a DFA node that points to nothing should be considered as equivalent. In $LR(0)$, it's fine to merge the states that both has no outgoing edges(that is, has no transition), but it’s not the case in some other LR algorithm, for example in $CLR$.
 
 ## LR Parse Controller
 
@@ -131,3 +137,14 @@ $$
 > Note: $R_j$ means reduce using Production $P_j$
 
 > Here note that because we are dealing with **LR(0) parser**, so **reduce action applys for ALL input characters (including ending symbol $`\#`$)**, we use $*$ to represent set $Action(S_i, x) = R_j$ for ALL terminal $x$ in this language.
+> 
+> However, we should keep in mind that in this case we only set the `ACTION` part of the table, and the `GOTO` part of the table is left unchanged.
+
+## Parse Table Examples
+
+![parse_table_example](https://github.com/user-attachments/assets/a577dbc1-8ccb-4880-8b37-05d75d78f337)
+
+Something worth noticing:
+
+- Add `acc` for augmented non-terminal with `#` lookahead.
+- No any reduce operation in `GOTO` part.
